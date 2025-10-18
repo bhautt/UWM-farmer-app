@@ -1,0 +1,93 @@
+[
+  {
+    "id": "farmer-01",
+    "name": "Alice Rodriguez",
+    "email": "alice@upperwestmarket.com",
+    "priority": 1,
+    "password": {
+      "salt": "25766ccc08cdf55ae6c75a60e7c4bd21",
+      "hash": "891240e9f663f95541a282b82be874eb954c0e7f4bef1db50f82ac7bc05b0129",
+      "iterations": 310000,
+      "keylen": 32,
+      "digest": "sha256"
+    }
+  },
+  {
+    "id": "farmer-02",
+    "name": "Benjamin Carter",
+    "email": "ben@upperwestmarket.com",
+    "priority": 2,
+    "password": {
+      "salt": "d257170b187604d81be31866beb894b7",
+      "hash": "489be48bb1300c89f3d56008ae6ac9869dd827368dfe289430a8c065f9258016",
+      "iterations": 310000,
+      "keylen": 32,
+      "digest": "sha256"
+    }
+  },
+  {
+    "id": "farmer-03",
+    "name": "Chloe Patel",
+    "email": "chloe@upperwestmarket.com",
+    "priority": 3,
+    "password": {
+      "salt": "67456bff874d47b19b0b965d9239c776",
+      "hash": "b457b96a23fd825d2de01df08a9d86dcccce92a169d64a98edb595bdb4983261",
+      "iterations": 310000,
+      "keylen": 32,
+      "digest": "sha256"
+    }
+  },
+  {
+    "id": "farmer-04",
+    "name": "Diego Rivera",
+    "email": "diego@upperwestmarket.com",
+    "priority": 4,
+    "password": {
+      "salt": "24d94bea571282a488c0176c19433111",
+      "hash": "3e19c6e258d677969c5aad852ce5aadac36d5263562a570e98e9d9b204db6a25",
+      "iterations": 310000,
+      "keylen": 32,
+      "digest": "sha256"
+    }
+  },
+  {
+    "id": "farmer-05",
+    "name": "Emma Thompson",
+    "email": "emma@upperwestmarket.com",
+    "priority": 5,
+    "password": {
+      "salt": "75f8ae9e672b0464df52a3ddaea8dbdc",
+      "hash": "baaa6fdcbe85abfc84e5d64a20b0f2276b0ac04bd90fcfd9950b809b193a07dd",
+      "iterations": 310000,
+      "keylen": 32,
+      "digest": "sha256"
+    }
+  },
+  {
+    "id": "farmer-06",
+    "name": "Felix Wong",
+    "email": "felix@upperwestmarket.com",
+    "priority": 6,
+    "password": {
+      "salt": "d28a01235320095a2499086e356ed46b",
+      "hash": "7117e22ee466f45d0ee28e241fa4437698602efe6f8935802e09fa5e284a8874",
+      "iterations": 310000,
+      "keylen": 32,
+      "digest": "sha256"
+    }
+  },
+  {
+    "id": "farmer-07",
+    "name": "Grace Nakamura",
+    "email": "grace@upperwestmarket.com",
+    "priority": 7,
+    "password": {
+      "salt": "b68b15f7513f7aca994f5d70b2405e91",
+      "hash": "cae87839a2b56212988c21249d7ada4a25128c541b35b2bd54b6714403d1bd66",
+      "iterations": 310000,
+      "keylen": 32,
+      "digest": "sha256"
+    }
+  }
+]
